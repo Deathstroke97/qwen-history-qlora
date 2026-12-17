@@ -1,0 +1,12 @@
+torch
+unsloth
+trl
+transformers
+datasets
+accelerate
+openai
+docling
+easyocr
+pdf2image
+opencv-python-headless
+matplotlib

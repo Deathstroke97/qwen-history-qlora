@@ -1,0 +1,12 @@
+.env
+.venv/
+venv/
+__pycache__/
+.pytest_cache/
+.ipynb_checkpoints/
+.DS_Store
+*.pdf
+history_text*.txt
+history_sft_*.json
+history_qwen_lora/
+outputs/
